@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,total_spent,customer_status
+C07001,Neha,Mishra,neha.mishra71@example.com,+917924895021,Kolkata,West Bengal,2026-05-18,59573.5,Active
+C07002,Krishna,Reddy,krishna.reddy72@example.com,+917315144891,Hyderabad,Telangana,2025-09-07,49965.02,Inactive
+C07003,Myra,Chavan,myra.chavan73@example.com,+917827524957,Ahmedabad,Gujarat,2025-12-19,74749.04,Pending
+C07004,Ananya,Pawar,ananya.pawar74@example.com,+917163577186,Indore,Madhya Pradesh,2026-04-10,23343.41,Active
+C07005,Vihaan,Gupta,vihaan.gupta75@example.com,+919190649866,Bengaluru,Karnataka,2025-05-03,40421.87,Pending
+C07006,Sai,Gupta,sai.gupta76@example.com,+917187556862,Nashik,Maharashtra,2026-05-11,54481.58,Pending
+C07007,Sara,Khan,sara.khan77@example.com,+917272368870,Pune,Maharashtra,2025-07-18,17447.5,Active
+C07008,Krishna,Sharma,krishna.sharma78@example.com,+916543669676,Indore,Madhya Pradesh,2026-07-01,20936.19,Active
+C07009,Riya,Khan,riya.khan79@example.com,+918739629302,Indore,Madhya Pradesh,2025-05-10,65200.36,Inactive
+C07010,Vihaan,Sharma,vihaan.sharma710@example.com,+918016044512,Jaipur,Rajasthan,2025-10-19,36164.21,Inactive
+C07011,Sai,Patil,sai.patil711@example.com,+916490000526,Delhi,Delhi,2026-05-05,61747.62,Inactive
+C07012,Myra,Verma,myra.verma712@example.com,+918948284698,Jaipur,Rajasthan,2026-10-07,4493.88,Active
+C07013,Amit,More,amit.more713@example.com,+917065972034,Delhi,Delhi,2025-03-29,9324.64,Inactive
+C07014,Sara,Bhosale,sara.bhosale714@example.com,+919331578385,Jaipur,Rajasthan,2025-08-20,39431.65,Inactive
+C07015,Nikhil,Nair,nikhil.nair715@example.com,+917841810119,Delhi,Delhi,2026-08-26,23250.83,Pending
+C07016,Vivaan,Bhosale,vivaan.bhosale716@example.com,+919275930923,Indore,Madhya Pradesh,2025-04-12,15980.2,Active
+C07017,Ishaan,Verma,ishaan.verma717@example.com,+916746523513,Nagpur,Maharashtra,2025-09-03,41623.42,Active
+C07018,Aarav,Iyer,aarav.iyer718@example.com,+918018258729,Chennai,Tamil Nadu,2026-09-01,22198.82,Active
+C07019,Krishna,Khan,krishna.khan719@example.com,+916305714736,Indore,Madhya Pradesh,2026-04-10,51710.18,Inactive
+C07020,Amit,More,amit.more720@example.com,+917825957977,Kolkata,West Bengal,2025-07-22,9050.83,Active

@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,total_spent,customer_status
+C06001,Meera,Sharma,meera.sharma61@example.com,+917840877826,Pune,Maharashtra,2026-10-21,10609.61,Inactive
+C06002,Sai,Patil,sai.patil62@example.com,+917405969000,Delhi,Delhi,2026-01-24,16268.69,Inactive
+C06003,Ananya,Jadhav,ananya.jadhav63@example.com,+917083497965,Delhi,Delhi,2026-03-08,62700.86,Inactive
+C06004,Aarav,Chavan,aarav.chavan64@example.com,+916963026855,Mumbai,Maharashtra,2025-12-25,48935.73,Pending
+C06005,Vivaan,Sharma,vivaan.sharma65@example.com,+919604460472,Nashik,Maharashtra,2025-07-24,2018.31,Active
+C06006,Ayaan,Deshmukh,ayaan.deshmukh66@example.com,+918422230882,Chennai,Tamil Nadu,2025-04-28,71107.9,Inactive
+C06007,Neha,Mehta,neha.mehta67@example.com,+918602289301,Bengaluru,Karnataka,2025-06-21,45739.94,Pending
+C06008,Neha,Kulkarni,neha.kulkarni68@example.com,+916464280597,Nagpur,Maharashtra,2025-11-15,43612.01,Inactive
+C06009,Meera,Jadhav,meera.jadhav69@example.com,+916326402374,Hyderabad,Telangana,2025-07-23,44611.29,Pending
+C06010,Ayaan,Kulkarni,ayaan.kulkarni610@example.com,+919651981656,Indore,Madhya Pradesh,2025-11-05,51477.3,Active
+C06011,Amit,More,amit.more611@example.com,+918288123416,Mumbai,Maharashtra,2025-12-22,32414.16,Inactive
+C06012,Aditya,Shah,aditya.shah612@example.com,+916054340558,Kolkata,West Bengal,2025-12-16,63793.38,Inactive
+C06013,Vihaan,Iyer,vihaan.iyer613@example.com,+919829285512,Bengaluru,Karnataka,2026-10-13,62238.69,Pending
+C06014,Arjun,Iyer,arjun.iyer614@example.com,+918793693337,Nagpur,Maharashtra,2026-06-19,20621.14,Pending
+C06015,Kavya,Mishra,kavya.mishra615@example.com,+919546503094,Chennai,Tamil Nadu,2026-03-23,54961.45,Inactive
+C06016,Ananya,Reddy,ananya.reddy616@example.com,+919786577118,Pune,Maharashtra,2025-10-13,34084.75,Inactive
+C06017,Meera,Bhosale,meera.bhosale617@example.com,+917444812497,Kolkata,West Bengal,2026-01-24,2638.15,Inactive
+C06018,Sai,Mishra,sai.mishra618@example.com,+919426663902,Nashik,Maharashtra,2025-12-30,19747.25,Inactive
+C06019,Pooja,Bhosale,pooja.bhosale619@example.com,+918387104291,Indore,Madhya Pradesh,2025-10-10,1256.26,Active
+C06020,Aditya,Reddy,aditya.reddy620@example.com,+918098425880,Indore,Madhya Pradesh,2026-02-21,41860.63,Active

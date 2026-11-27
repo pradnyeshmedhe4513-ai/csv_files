@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,total_spent,customer_status
+C03001,Vihaan,Patil,vihaan.patil31@example.com,+919590711152,Kolkata,West Bengal,2026-07-08,1599.46,Active
+C03002,Nikhil,Reddy,nikhil.reddy32@example.com,+918085812759,Nagpur,Maharashtra,2026-02-21,36361.2,Inactive
+C03003,Pooja,Patil,pooja.patil33@example.com,+916009257255,Nagpur,Maharashtra,2026-01-24,73905.51,Inactive
+C03004,Nikhil,Nair,nikhil.nair34@example.com,+918991837720,Delhi,Delhi,2026-03-10,71820.16,Pending
+C03005,Priya,Mishra,priya.mishra35@example.com,+917274350418,Nagpur,Maharashtra,2025-07-14,16718.72,Active
+C03006,Meera,Chavan,meera.chavan36@example.com,+916245522987,Mumbai,Maharashtra,2025-11-18,4235.6,Inactive
+C03007,Kiara,Shah,kiara.shah37@example.com,+918181106786,Nagpur,Maharashtra,2025-02-28,6468.3,Active
+C03008,Aditya,Bhosale,aditya.bhosale38@example.com,+917734202799,Pune,Maharashtra,2025-08-29,9431.55,Pending
+C03009,Ayaan,More,ayaan.more39@example.com,+918660223333,Jaipur,Rajasthan,2025-02-10,6607.76,Pending
+C03010,Meera,More,meera.more310@example.com,+917119980130,Ahmedabad,Gujarat,2025-11-20,15717.31,Pending
+C03011,Ananya,Reddy,ananya.reddy311@example.com,+916562117925,Delhi,Delhi,2026-02-10,50540.92,Inactive
+C03012,Ira,Singh,ira.singh312@example.com,+917968321319,Pune,Maharashtra,2025-01-10,46776.36,Pending
+C03013,Vihaan,Verma,vihaan.verma313@example.com,+918172758220,Ahmedabad,Gujarat,2025-08-07,20257.43,Inactive
+C03014,Pooja,Verma,pooja.verma314@example.com,+917224011538,Nashik,Maharashtra,2026-01-14,12252.14,Pending
+C03015,Neha,Khan,neha.khan315@example.com,+918271782991,Jaipur,Rajasthan,2026-11-01,1082.82,Pending
+C03016,Krishna,Kulkarni,krishna.kulkarni316@example.com,+916495762348,Nagpur,Maharashtra,2025-09-28,66783.6,Pending
+C03017,Riya,Deshmukh,riya.deshmukh317@example.com,+918597724331,Delhi,Delhi,2025-10-16,16191.91,Inactive
+C03018,Reyansh,Mehta,reyansh.mehta318@example.com,+917078557553,Ahmedabad,Gujarat,2026-05-16,67947.57,Active
+C03019,Aditya,Iyer,aditya.iyer319@example.com,+916015228622,Delhi,Delhi,2025-02-15,25349.96,Active
+C03020,Rahul,Mehta,rahul.mehta320@example.com,+918369449369,Nagpur,Maharashtra,2026-03-29,53072.22,Pending

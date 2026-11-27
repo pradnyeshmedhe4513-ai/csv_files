@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,total_spent,customer_status
+C01001,Rahul,Kulkarni,rahul.kulkarni11@example.com,+917051802512,Mumbai,Maharashtra,2025-10-09,17129.2,Pending
+C01002,Vihaan,Chavan,vihaan.chavan12@example.com,+917812140441,Pune,Maharashtra,2026-08-28,2867.81,Active
+C01003,Reyansh,Reddy,reyansh.reddy13@example.com,+916113971123,Ahmedabad,Gujarat,2026-09-09,42312.76,Pending
+C01004,Rahul,Chavan,rahul.chavan14@example.com,+917929338154,Hyderabad,Telangana,2025-08-14,44400.29,Active
+C01005,Kavya,Joshi,kavya.joshi15@example.com,+917461364854,Indore,Madhya Pradesh,2026-03-09,21201.41,Active
+C01006,Kavya,Singh,kavya.singh16@example.com,+917631775357,Pune,Maharashtra,2025-04-05,7705.37,Inactive
+C01007,Sara,Mehta,sara.mehta17@example.com,+918303082117,Mumbai,Maharashtra,2026-04-16,9799.55,Inactive
+C01008,Aditya,Chavan,aditya.chavan18@example.com,+918656522106,Delhi,Delhi,2026-10-06,66466.16,Inactive
+C01009,Meera,Gupta,meera.gupta19@example.com,+916196814233,Indore,Madhya Pradesh,2025-03-13,49764.12,Inactive
+C01010,Aditya,Reddy,aditya.reddy110@example.com,+917193887545,Pune,Maharashtra,2026-01-25,34279.07,Inactive
+C01011,Sai,Pawar,sai.pawar111@example.com,+918878380452,Bengaluru,Karnataka,2025-08-03,20389.85,Pending
+C01012,Rahul,Verma,rahul.verma112@example.com,+916735034881,Jaipur,Rajasthan,2026-10-13,40293.42,Active
+C01013,Sai,Nair,sai.nair113@example.com,+919974524834,Hyderabad,Telangana,2025-10-04,48179.98,Pending
+C01014,Ayaan,Singh,ayaan.singh114@example.com,+919529615275,Mumbai,Maharashtra,2025-08-23,2891.47,Inactive
+C01015,Aadhya,Mehta,aadhya.mehta115@example.com,+919921889760,Pune,Maharashtra,2025-08-05,70746.77,Pending
+C01016,Ananya,Gupta,ananya.gupta116@example.com,+917699226064,Kolkata,West Bengal,2026-05-27,66408.89,Pending
+C01017,Ira,Deshmukh,ira.deshmukh117@example.com,+917059257080,Delhi,Delhi,2025-05-23,56001.68,Pending
+C01018,Ishaan,More,ishaan.more118@example.com,+917715412119,Hyderabad,Telangana,2026-08-21,27468.74,Active
+C01019,Kiara,Mishra,kiara.mishra119@example.com,+919698408854,Pune,Maharashtra,2025-02-18,8668.86,Pending
+C01020,Sai,Iyer,sai.iyer120@example.com,+917652563013,Jaipur,Rajasthan,2025-03-07,28930.64,Inactive

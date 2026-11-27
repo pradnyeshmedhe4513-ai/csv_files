@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,total_spent,customer_status
+C02001,Kiara,Mehta,kiara.mehta21@example.com,+918921794983,Ahmedabad,Gujarat,2025-01-12,54193.78,Pending
+C02002,Pooja,Chavan,pooja.chavan22@example.com,+917461042543,Delhi,Delhi,2026-10-19,8810.64,Inactive
+C02003,Sai,Nair,sai.nair23@example.com,+918150000991,Mumbai,Maharashtra,2025-09-27,57266.18,Pending
+C02004,Nikhil,Kulkarni,nikhil.kulkarni24@example.com,+919614942327,Kolkata,West Bengal,2025-11-02,48101.74,Pending
+C02005,Reyansh,Deshmukh,reyansh.deshmukh25@example.com,+918316615266,Bengaluru,Karnataka,2025-06-15,71535.73,Pending
+C02006,Nikhil,Sharma,nikhil.sharma26@example.com,+918098545541,Jaipur,Rajasthan,2025-11-28,1951.02,Inactive
+C02007,Pooja,Khan,pooja.khan27@example.com,+917034535593,Nashik,Maharashtra,2025-03-01,65911.72,Active
+C02008,Aditya,Mishra,aditya.mishra28@example.com,+919289233844,Pune,Maharashtra,2026-06-30,9869.16,Pending
+C02009,Myra,Chavan,myra.chavan29@example.com,+918266341635,Nagpur,Maharashtra,2025-09-29,65496.26,Inactive
+C02010,Reyansh,Chavan,reyansh.chavan210@example.com,+919062092518,Indore,Madhya Pradesh,2025-07-25,23722.86,Pending
+C02011,Rahul,Pawar,rahul.pawar211@example.com,+917939118223,Chennai,Tamil Nadu,2026-06-14,9514.81,Active
+C02012,Aditya,Singh,aditya.singh212@example.com,+918379074819,Mumbai,Maharashtra,2026-08-26,17643.55,Active
+C02013,Aarav,Verma,aarav.verma213@example.com,+916252860896,Indore,Madhya Pradesh,2026-10-09,17556.16,Active
+C02014,Karan,Singh,karan.singh214@example.com,+917022222125,Pune,Maharashtra,2026-06-11,21246.56,Inactive
+C02015,Reyansh,Chavan,reyansh.chavan215@example.com,+918474810179,Nagpur,Maharashtra,2026-08-08,35713.99,Inactive
+C02016,Amit,Iyer,amit.iyer216@example.com,+916416314667,Nashik,Maharashtra,2025-04-07,49594.21,Inactive
+C02017,Saanvi,Iyer,saanvi.iyer217@example.com,+918892078691,Chennai,Tamil Nadu,2025-02-25,49182.43,Pending
+C02018,Vihaan,Patil,vihaan.patil218@example.com,+919438518641,Hyderabad,Telangana,2025-12-14,64694.6,Active
+C02019,Reyansh,Gupta,reyansh.gupta219@example.com,+916602078388,Ahmedabad,Gujarat,2026-04-05,31930.18,Inactive
+C02020,Ira,Reddy,ira.reddy220@example.com,+919470429115,Pune,Maharashtra,2026-03-30,64670.51,Pending

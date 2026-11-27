@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,total_spent,customer_status
+C09001,Meera,Mishra,meera.mishra91@example.com,+918313185971,Nagpur,Maharashtra,2026-04-03,36583.43,Inactive
+C09002,Riya,Chavan,riya.chavan92@example.com,+917382023198,Hyderabad,Telangana,2026-04-12,65285.33,Pending
+C09003,Ayaan,More,ayaan.more93@example.com,+919676547724,Hyderabad,Telangana,2025-08-28,58278.06,Active
+C09004,Ananya,Mishra,ananya.mishra94@example.com,+917658195603,Indore,Madhya Pradesh,2026-01-26,74136.84,Pending
+C09005,Arjun,Mishra,arjun.mishra95@example.com,+918157324056,Mumbai,Maharashtra,2025-05-10,72418.84,Inactive
+C09006,Karan,Kulkarni,karan.kulkarni96@example.com,+918258942692,Chennai,Tamil Nadu,2025-04-13,68327.9,Active
+C09007,Rohan,Deshmukh,rohan.deshmukh97@example.com,+916662976399,Hyderabad,Telangana,2026-11-02,6074.7,Inactive
+C09008,Ananya,Bhosale,ananya.bhosale98@example.com,+918791027186,Indore,Madhya Pradesh,2026-02-12,6483.49,Inactive
+C09009,Karan,Chavan,karan.chavan99@example.com,+918692081959,Hyderabad,Telangana,2025-11-21,54044.45,Inactive
+C09010,Karan,Chavan,karan.chavan910@example.com,+916293864877,Mumbai,Maharashtra,2026-09-25,17990.38,Pending
+C09011,Nikhil,Khan,nikhil.khan911@example.com,+917863893256,Nashik,Maharashtra,2025-04-03,73386.16,Pending
+C09012,Neha,Kulkarni,neha.kulkarni912@example.com,+918980712298,Chennai,Tamil Nadu,2025-06-20,22810.22,Active
+C09013,Vivaan,Singh,vivaan.singh913@example.com,+917539588337,Mumbai,Maharashtra,2025-10-28,28425.66,Active
+C09014,Ayaan,Shah,ayaan.shah914@example.com,+918928310291,Hyderabad,Telangana,2026-08-03,59542.7,Active
+C09015,Sai,Verma,sai.verma915@example.com,+918661635754,Jaipur,Rajasthan,2026-01-27,51393.53,Inactive
+C09016,Nikhil,More,nikhil.more916@example.com,+917980623803,Nagpur,Maharashtra,2025-08-26,48023.9,Inactive
+C09017,Ishaan,Sharma,ishaan.sharma917@example.com,+918910316591,Chennai,Tamil Nadu,2025-10-22,41221.56,Active
+C09018,Ira,Pawar,ira.pawar918@example.com,+918744220825,Jaipur,Rajasthan,2025-11-03,72171.17,Pending
+C09019,Ishaan,Nair,ishaan.nair919@example.com,+917652244897,Delhi,Delhi,2025-07-23,64073.49,Active
+C09020,Ayaan,Jadhav,ayaan.jadhav920@example.com,+918468798461,Jaipur,Rajasthan,2026-01-03,22542.49,Pending

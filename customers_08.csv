@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,total_spent,customer_status
+C08001,Rahul,Deshmukh,rahul.deshmukh81@example.com,+916306702926,Delhi,Delhi,2025-05-26,4943.03,Inactive
+C08002,Sara,More,sara.more82@example.com,+916534094883,Delhi,Delhi,2026-03-26,35418.0,Inactive
+C08003,Neha,Jadhav,neha.jadhav83@example.com,+918319203166,Delhi,Delhi,2026-05-28,37287.74,Active
+C08004,Sara,Patil,sara.patil84@example.com,+918592930364,Hyderabad,Telangana,2025-11-27,19152.41,Active
+C08005,Ayaan,More,ayaan.more85@example.com,+919284620817,Jaipur,Rajasthan,2025-01-22,50584.98,Inactive
+C08006,Meera,Patil,meera.patil86@example.com,+918228932714,Nagpur,Maharashtra,2026-04-27,49037.46,Inactive
+C08007,Sai,More,sai.more87@example.com,+919497155420,Hyderabad,Telangana,2026-10-13,37133.57,Active
+C08008,Myra,Pawar,myra.pawar88@example.com,+917378934717,Hyderabad,Telangana,2025-12-08,50424.95,Active
+C08009,Ananya,Iyer,ananya.iyer89@example.com,+917237886015,Indore,Madhya Pradesh,2026-05-23,49862.47,Inactive
+C08010,Sneha,Chavan,sneha.chavan810@example.com,+916378213925,Mumbai,Maharashtra,2026-04-11,23931.53,Inactive
+C08011,Vihaan,Jadhav,vihaan.jadhav811@example.com,+918824629834,Ahmedabad,Gujarat,2025-01-02,65267.88,Inactive
+C08012,Saanvi,Patil,saanvi.patil812@example.com,+917553830525,Nashik,Maharashtra,2026-06-15,46886.22,Inactive
+C08013,Rahul,Nair,rahul.nair813@example.com,+917146997816,Mumbai,Maharashtra,2025-07-28,41416.86,Inactive
+C08014,Ira,Mishra,ira.mishra814@example.com,+918705925058,Pune,Maharashtra,2025-01-30,45860.94,Active
+C08015,Neha,Joshi,neha.joshi815@example.com,+916058731376,Delhi,Delhi,2026-07-19,41642.73,Active
+C08016,Ayaan,Kulkarni,ayaan.kulkarni816@example.com,+918781891923,Chennai,Tamil Nadu,2025-05-01,62494.67,Inactive
+C08017,Nikhil,Khan,nikhil.khan817@example.com,+917784517419,Ahmedabad,Gujarat,2025-10-07,62686.93,Inactive
+C08018,Ayaan,Nair,ayaan.nair818@example.com,+917647489402,Ahmedabad,Gujarat,2025-05-29,14700.47,Pending
+C08019,Kiara,Deshmukh,kiara.deshmukh819@example.com,+919318614428,Pune,Maharashtra,2025-10-10,59355.46,Inactive
+C08020,Ananya,Shah,ananya.shah820@example.com,+917214784185,Delhi,Delhi,2025-01-03,54590.8,Pending

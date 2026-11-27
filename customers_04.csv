@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,total_spent,customer_status
+C04001,Aarav,Kulkarni,aarav.kulkarni41@example.com,+918343292475,Pune,Maharashtra,2025-06-02,3184.1,Inactive
+C04002,Meera,Chavan,meera.chavan42@example.com,+916547374338,Nagpur,Maharashtra,2026-03-17,3616.25,Inactive
+C04003,Pooja,Patil,pooja.patil43@example.com,+918929454134,Bengaluru,Karnataka,2025-08-04,19089.97,Active
+C04004,Diya,Chavan,diya.chavan44@example.com,+919218981849,Hyderabad,Telangana,2026-09-28,12014.22,Active
+C04005,Karan,Joshi,karan.joshi45@example.com,+916106456634,Nagpur,Maharashtra,2026-02-27,13862.37,Inactive
+C04006,Amit,Iyer,amit.iyer46@example.com,+917145921803,Kolkata,West Bengal,2025-09-12,12360.24,Pending
+C04007,Vihaan,Jadhav,vihaan.jadhav47@example.com,+916955345537,Mumbai,Maharashtra,2026-04-27,15368.18,Inactive
+C04008,Diya,Khan,diya.khan48@example.com,+916101637979,Nashik,Maharashtra,2025-08-17,49672.47,Inactive
+C04009,Ananya,Mehta,ananya.mehta49@example.com,+917508161137,Pune,Maharashtra,2025-10-13,48290.39,Inactive
+C04010,Priya,Chavan,priya.chavan410@example.com,+916495389030,Bengaluru,Karnataka,2025-01-29,65839.36,Inactive
+C04011,Sai,More,sai.more411@example.com,+916465585404,Delhi,Delhi,2025-02-09,44944.56,Inactive
+C04012,Rohan,Singh,rohan.singh412@example.com,+918196545325,Hyderabad,Telangana,2026-09-13,9115.61,Pending
+C04013,Reyansh,Mehta,reyansh.mehta413@example.com,+916007263971,Mumbai,Maharashtra,2026-03-23,39234.07,Pending
+C04014,Priya,Gupta,priya.gupta414@example.com,+916300535210,Bengaluru,Karnataka,2026-03-18,71191.15,Inactive
+C04015,Sara,Singh,sara.singh415@example.com,+919091320992,Kolkata,West Bengal,2025-05-08,67553.49,Pending
+C04016,Krishna,Iyer,krishna.iyer416@example.com,+918994487334,Bengaluru,Karnataka,2026-02-17,22526.31,Active
+C04017,Reyansh,Iyer,reyansh.iyer417@example.com,+918909058412,Kolkata,West Bengal,2026-01-24,56236.02,Active
+C04018,Sara,More,sara.more418@example.com,+918353372386,Delhi,Delhi,2026-02-20,62612.53,Inactive
+C04019,Krishna,Gupta,krishna.gupta419@example.com,+918605591588,Hyderabad,Telangana,2026-08-17,49275.57,Inactive
+C04020,Ira,Nair,ira.nair420@example.com,+918195475598,Kolkata,West Bengal,2025-08-07,35752.37,Pending

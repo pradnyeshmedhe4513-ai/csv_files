@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,total_spent,customer_status
+C10001,Krishna,Sharma,krishna.sharma101@example.com,+917178884276,Kolkata,West Bengal,2026-02-10,1103.3,Pending
+C10002,Kavya,Patil,kavya.patil102@example.com,+919577015837,Jaipur,Rajasthan,2026-05-24,67859.57,Inactive
+C10003,Kavya,Reddy,kavya.reddy103@example.com,+916940617318,Jaipur,Rajasthan,2025-12-27,47928.03,Pending
+C10004,Ishaan,Deshmukh,ishaan.deshmukh104@example.com,+919880089348,Kolkata,West Bengal,2025-04-10,47245.63,Active
+C10005,Krishna,Nair,krishna.nair105@example.com,+917567067057,Mumbai,Maharashtra,2026-08-17,55060.8,Active
+C10006,Nikhil,Khan,nikhil.khan106@example.com,+916754368373,Bengaluru,Karnataka,2026-03-02,15459.21,Pending
+C10007,Pooja,Pawar,pooja.pawar107@example.com,+919923396682,Ahmedabad,Gujarat,2026-05-29,20803.29,Active
+C10008,Ishaan,Mishra,ishaan.mishra108@example.com,+919454152476,Delhi,Delhi,2025-12-13,9080.14,Active
+C10009,Arjun,Reddy,arjun.reddy109@example.com,+919632444865,Kolkata,West Bengal,2026-02-11,60441.78,Inactive
+C10010,Aditya,Jadhav,aditya.jadhav1010@example.com,+918304560537,Mumbai,Maharashtra,2025-09-28,9707.36,Inactive
+C10011,Priya,Mehta,priya.mehta1011@example.com,+919532255403,Jaipur,Rajasthan,2026-01-26,48071.92,Inactive
+C10012,Vihaan,Reddy,vihaan.reddy1012@example.com,+918660933507,Chennai,Tamil Nadu,2025-01-26,66375.5,Pending
+C10013,Ananya,Bhosale,ananya.bhosale1013@example.com,+916271515109,Nashik,Maharashtra,2026-10-26,47837.59,Inactive
+C10014,Nikhil,Khan,nikhil.khan1014@example.com,+916501119337,Kolkata,West Bengal,2026-02-23,10913.39,Active
+C10015,Krishna,Mishra,krishna.mishra1015@example.com,+917008458444,Pune,Maharashtra,2025-04-10,66600.82,Active
+C10016,Aadhya,Nair,aadhya.nair1016@example.com,+917800135697,Bengaluru,Karnataka,2026-07-08,44256.86,Pending
+C10017,Arjun,Iyer,arjun.iyer1017@example.com,+919580684522,Kolkata,West Bengal,2025-04-12,36956.35,Inactive
+C10018,Ishaan,Patil,ishaan.patil1018@example.com,+916933166190,Indore,Madhya Pradesh,2026-01-15,33532.04,Active
+C10019,Karan,Pawar,karan.pawar1019@example.com,+918338463041,Pune,Maharashtra,2026-01-12,67676.37,Pending
+C10020,Diya,Patil,diya.patil1020@example.com,+916815221547,Hyderabad,Telangana,2025-10-10,72631.41,Inactive

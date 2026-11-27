@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,total_spent,customer_status
+C05001,Sai,Verma,sai.verma51@example.com,+918851230518,Delhi,Delhi,2026-06-12,47654.09,Inactive
+C05002,Aditya,Reddy,aditya.reddy52@example.com,+916964824319,Kolkata,West Bengal,2025-11-14,60588.94,Active
+C05003,Aarav,Patil,aarav.patil53@example.com,+918625401719,Nashik,Maharashtra,2026-05-02,63805.46,Active
+C05004,Ira,Iyer,ira.iyer54@example.com,+916835092972,Kolkata,West Bengal,2026-08-13,54016.77,Inactive
+C05005,Myra,Jadhav,myra.jadhav55@example.com,+918817747689,Nashik,Maharashtra,2025-06-01,51727.87,Active
+C05006,Kavya,Iyer,kavya.iyer56@example.com,+919453625530,Nashik,Maharashtra,2025-06-30,71868.47,Pending
+C05007,Ira,Patil,ira.patil57@example.com,+919940503685,Ahmedabad,Gujarat,2025-09-13,63701.06,Inactive
+C05008,Arjun,Nair,arjun.nair58@example.com,+918400565848,Kolkata,West Bengal,2026-06-28,44861.2,Inactive
+C05009,Sara,Shah,sara.shah59@example.com,+917915184358,Hyderabad,Telangana,2026-07-16,67342.0,Pending
+C05010,Karan,Mishra,karan.mishra510@example.com,+919228856718,Chennai,Tamil Nadu,2025-09-23,18919.36,Pending
+C05011,Ishaan,Shah,ishaan.shah511@example.com,+917027553177,Chennai,Tamil Nadu,2026-10-04,20957.51,Active
+C05012,Neha,Khan,neha.khan512@example.com,+917442454200,Nashik,Maharashtra,2025-10-06,24318.36,Pending
+C05013,Aditya,Deshmukh,aditya.deshmukh513@example.com,+917645124051,Nagpur,Maharashtra,2025-08-25,52199.26,Pending
+C05014,Reyansh,Verma,reyansh.verma514@example.com,+917421124738,Hyderabad,Telangana,2026-02-22,40924.53,Inactive
+C05015,Vivaan,Gupta,vivaan.gupta515@example.com,+919886251649,Hyderabad,Telangana,2026-02-03,57849.79,Pending
+C05016,Aarav,More,aarav.more516@example.com,+916025323460,Hyderabad,Telangana,2026-05-04,70734.25,Inactive
+C05017,Kavya,Jadhav,kavya.jadhav517@example.com,+919210555359,Hyderabad,Telangana,2026-07-06,55230.24,Pending
+C05018,Pooja,Reddy,pooja.reddy518@example.com,+917172248246,Chennai,Tamil Nadu,2025-08-13,32969.78,Active
+C05019,Aadhya,Singh,aadhya.singh519@example.com,+919110335359,Kolkata,West Bengal,2026-02-19,12795.83,Inactive
+C05020,Nikhil,Deshmukh,nikhil.deshmukh520@example.com,+916115820025,Jaipur,Rajasthan,2026-07-01,68066.2,Pending
